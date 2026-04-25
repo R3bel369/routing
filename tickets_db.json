@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Test User",
+    "email": "test@example.com",
+    "issue": "I forgot my password and cannot login to the system",
+    "department": "Auth Team",
+    "status": "in-progress",
+    "id": "2960f4c3-f23e-4e3f-bf6b-f344e210d3b4",
+    "createdAt": "2026-04-23T10:42:11.710Z"
+  },
+  {
+    "name": "raj",
+    "email": "r123@gamil.com",
+    "issue": "bug",
+    "department": "Software Team",
+    "status": "in-progress",
+    "id": "59c4ebd5-cf9d-4b60-8aa6-682d816fe5e6",
+    "createdAt": "2026-04-23T10:57:54.369Z"
+  }
+]
